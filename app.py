@@ -68,7 +68,7 @@ col1, col2 = st.columns([2, 1])
 
 with col1:
     # Search bar
-    search_query = st.text_input("🔍 Search Series (keyword)", placeholder="e.g. inflation, unemployment, GDP Turkey")
+    search_query = st.text_input("🔍 Search Series (keyword)", placeholder="e.g. inflation, unemployment, GDP Turkey, interest, debt..vb")
 
     if search_query.strip():
         # Search mode
